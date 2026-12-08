@@ -17,6 +17,7 @@ Freestyle SVG Exporter は Blender 拡張サイトからインストールして
 4. Freestyle SVG Exporter 拡張もインストール・有効化されていることを確認します。
 
 ## 使い方
+<img src="panel_img.png">
 
 1. 型紙にするメッシュを選択します。複数選択した場合はアクティブなメッシュだけが対象です。
 2. 3Dビューポートで `N` キーを押し、`Drill Template` タブを開きます。
